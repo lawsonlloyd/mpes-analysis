@@ -8,7 +8,7 @@ Created on Sat Mar 15 15:51:29 2025
 
 import numpy as np
 import csv
-from Loader import DataLoader
+from loader import DataLoader
 import xarray as xr
 
 #%%
